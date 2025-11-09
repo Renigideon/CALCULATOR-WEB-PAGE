@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My calculator</title>
+    <link rel="stylesheet" href="stylecalc.css">
+</head>
+<body>
+    <div class="header">
+        <div class="calchead">
+        
+            <div class="display">
+                <input type="text" name="display" id="display">
+            </div>
+            <div class="typepad1">
+            <input type="button" value="1" onclick="display.value+='1'" id="one">
+            <input type="button" value="2" onclick="display.value+='2'" id="two">
+            <input type="button" value="3" onclick="display.value+='3'" id="three">
+            <input type="button" value="AC" onclick="display.value=' '" id="ac">
+            <br>
+            <input type="button" value="4" onclick="display.value+='4'" id="four">
+            <input type="button" value="5" onclick="display.value+='5'" id="five">
+            <input type="button" value="6" onclick="display.value+='6'" id="six">
+            <input type="button" value="+" onclick="display.value+='+'" id="seven">
+            <br>
+            <input type="button" value="7" onclick="display.value+='7'" id="seven">
+            <input type="button" value="8" onclick="display.value+='8'" id="eight">
+            <input type="button" value="9" onclick="display.value+='9'" id="nine">
+            <input type="button" value="-" onclick="display.value+='-'" id="sub">
+            <br>
+            <input type="button" value="0" onclick="display.value+='0'" id="zero">
+            <input type="button" value="*" onclick="display.value+='*'" id="mul">
+            <input type="button" value="/" onclick="display.value+='/'" id="divide">
+            <input type="button" value="=" onclick="display.value=eval(display.value)" id="equal">
+
+        </div>
+        </div>
+
+    </div>
+    
+</body>
+<script src="script.js">
+
+
+</script>
+</html>

@@ -1,0 +1,145 @@
+.header{
+    width: 100%;
+    height: 800px;
+    border: 2px solid red;
+    background-color: black;
+}
+.calchead{
+    width: 600px;
+    height: 530px;
+    border: 2px solid;
+    margin-left: 360px;
+    margin-top: 90px;
+    background-color: darkgreen;
+    border-radius: 10%;
+}
+#display{
+    height: 85px;
+    width: 570px;
+    border: 2px solid red;
+    margin: 14px;
+    margin-top: 45px;
+    background-color: black;
+    color: white;
+    border-radius: 10%;
+}
+.typepad{
+    height: 500px;
+    width: 600px;
+    border: 2px solid red;
+}
+#one{
+    height: 45px;
+    width: 45px;
+    border-radius: 15%;
+    margin: 15px;
+    font-weight: bolder;
+    background-color: chartreuse;
+    
+    
+}
+#two{
+    height: 45px;
+    width: 45px;
+    border-radius: 15%;
+    margin: 15px;
+    font-weight: bolder;background-color: chartreuse;
+}
+#three{
+    height: 45px;
+    width: 45px;
+    border-radius: 15%;
+    margin: 15px;
+    font-weight: bolder;background-color: chartreuse;
+}
+#ac{
+    height: 45px;
+    width: 45px;
+    border-radius: 15%;
+    margin: 15px;
+    font-weight: bolder;background-color: black; color: white;
+}
+#four{
+     height: 45px;
+    width: 45px;
+    border-radius: 15%;
+    margin: 15px;
+    font-weight: bolder;background-color: chartreuse;
+}
+#five{
+     height: 45px;
+    width: 45px;
+    border-radius: 15%;
+    margin: 15px;
+    font-weight: bolder;background-color: chartreuse;
+}
+#six{
+     height: 45px;
+    width: 45px;
+    border-radius: 15%;
+    margin: 15px;
+    font-weight: bolder;background-color: chartreuse;
+}
+#add{
+     height: 45px;
+    width: 45px;
+    border-radius: 15%;
+    margin: 15px;
+    font-weight: bolder;background-color: red;
+}
+#seven{
+     height: 45px;
+    width: 45px;
+    border-radius: 15%;
+    margin: 15px;
+    font-weight: bolder;background-color: chartreuse;
+}
+#eight{
+     height: 45px;
+    width: 45px;
+    border-radius: 15%;
+    margin: 15px;
+    font-weight: bolder;background-color: chartreuse;
+}
+#nine{
+     height: 45px;
+    width: 45px;
+    border-radius: 15%;
+    margin: 15px;
+    font-weight: bolder;background-color: chartreuse;
+}
+#sub{
+     height: 45px;
+    width: 45px;
+    border-radius: 15%;
+    margin: 15px;
+    font-weight: bolder;background-color: red;
+}
+#zero{
+     height: 45px;
+    width: 45px;
+    border-radius: 15%;
+    margin: 15px;
+    font-weight: bolder;background-color: chartreuse;
+}
+#mul{
+     height: 45px;
+    width: 45px;
+    border-radius: 15%;
+    margin: 15px;
+    font-weight: bolder;background-color: red;
+}
+#divide{
+     height: 45px;
+    width: 45px;
+    border-radius: 15%;
+    margin: 15px;
+    font-weight: bolder;background-color: red;
+}
+#equal{
+     height: 45px;
+    width: 45px;
+    border-radius: 15%;
+    margin: 15px;
+    font-weight: bolder;background-color: red;
+}
